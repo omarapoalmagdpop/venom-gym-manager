@@ -1,0 +1,58 @@
+{
+  "code": 0,
+  "msg": "success",
+  "processed_time": 0.5838,
+  "data": {
+    "id": "7640547156377586964",
+    "region": "SA",
+    "title": "قل متاع الدنيا قليل | The enjoyment of the world is few || #ياسر_الدوسري #قران #اكتب_شي_توجر_عليه #تلاوة_خاشعة ",
+    "content_desc": [],
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0YHiYarB3ArthI8gTVaEBiIBDMPOGtIniMaA~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=b795ebe2&x-expires=1783069200&x-signature=A7zSmXFbawnQkyCrSXtdSRH5Vf4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&sc=cover&biz_tag=tt_video&s=AWEME_DETAIL",
+    "ai_dynamic_cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooEiTBatcpDJYGH3gaI6AOPgBAIaiMBQr8ViI~tplv-tiktokx-origin.image?dr=8606&refresh_token=42ef6508&x-expires=1783069200&x-signature=JjCmIhYr3fiQYq6dUTAggopW4B8%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=dynamic_cover",
+    "origin_cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oI1ETGDIVPaiDABiMHMrO38aZYrBIPAiAAIgt~tplv-tiktokx-shrink-aq:360:360:q75.webp?dr=11731&refresh_token=e126dc05&x-expires=1783069200&x-signature=GVlIyQOZMKmaxB6lsCD%2FW6vG6uA%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=feed_cover",
+    "duration": 36,
+    "play": "https://v16m.tiktokcdn-us.com/282bf88e041a43176567c978bd22b3ac/6a468446/video/tos/alisg/tos-alisg-pve-0037c001/oo8MgA3AEIDOiBGBBAlHQEaIVYPWa5tTHziri/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=305&ft=BIcq8VY1wyqRft9EOr_hFJ4_A0piiT_cQjKJxumYAG0P3-I&mime_type=video_mp4&rc=ZzY1ZmlpZGk4ZmU2ZjhoZEBpajY7Z3Y5cmZkOzMzODczNEAzYWJgMjVfNjMxMmM2MS42YSMwcG8wMmQ0bjFhLS1kMTFzcw%3D%3D&vvpl=1&l=202607020930429A7FBA6263C30802AEC4&btag=e000c8000",
+    "wmplay": "https://v16m.tiktokcdn-us.com/2f846bbe71db7037f9cce23a35f210b6/6a468446/video/tos/alisg/tos-alisg-pve-0037c001/ooir45GiCYgOtyaBIVHYMuPD8iEBQiAIvaE3A/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=577&eid=20480&ft=BIcq8VY1wyqRft9EOr_hFJ4_A0piiT_cQjKJxumYAG0P3-I&mime_type=video_mp4&rc=NmVoZzg7Zjw0Ojc4NzRmPEBpajY7Z3Y5cmZkOzMzODczNEBeMTI1MDQtXy8xNi8vYF5eYSMwcG8wMmQ0bjFhLS1kMTFzcw%3D%3D&vvpl=1&l=202607020930429A7FBA6263C30802AEC4&btag=e000c8000",
+    "size": 1409873,
+    "wm_size": 2669039,
+    "music": "https://v16-ies-music.tiktokcdn-us.com/f06ca42193f245c61de515658f7d5682/6a4f6a8a/video/tos/alisg/tos-alisg-v-27dcd7/oIAiUMmNWklIgB7wiIr61aRWYtMY4BCv1AiK3/?a=583965&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=125&ft=B7czJVY1wyqRft9EOr_hFJ4_A0piiT_cQjKJxumYAG0P3-I&mime_type=audio_mpeg&rc=MzlnOGk6ODM5OjY5Z2lmZ0BpM282PHU5cmdkOzMzODU8NEA2MF8tMWFgNi8xM18yMDMwYSNnYzRsMmRrbjFhLS1kMS1zcw%3D%3D&vvpl=1&l=202607020930429A7FBA6263C30802AEC4&btag=e000c8000&shp=d05b14bd&shcp=-",
+    "music_info": {
+      "id": "7640547214145768200",
+      "title": "original sound - tlawo.22",
+      "play": "https://v16-ies-music.tiktokcdn-us.com/f06ca42193f245c61de515658f7d5682/6a4f6a8a/video/tos/alisg/tos-alisg-v-27dcd7/oIAiUMmNWklIgB7wiIr61aRWYtMY4BCv1AiK3/?a=583965&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=125&ft=B7czJVY1wyqRft9EOr_hFJ4_A0piiT_cQjKJxumYAG0P3-I&mime_type=audio_mpeg&rc=MzlnOGk6ODM5OjY5Z2lmZ0BpM282PHU5cmdkOzMzODU8NEA2MF8tMWFgNi8xM18yMDMwYSNnYzRsMmRrbjFhLS1kMS1zcw%3D%3D&vvpl=1&l=202607020930429A7FBA6263C30802AEC4&btag=e000c8000&shp=d05b14bd&shcp=-",
+      "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d99b4ae2a899e390be285637120ca9a7~tplv-tiktokx-cropcenter-q:1080:1080:q70.jpeg?dr=8837&idc=useast5&ps=87d6e48a&refresh_token=b14b9972&s=AWEME_DETAIL&sc=avatar&shcp=1d1a97fc&shp=d05b14bd&t=223449c4&x-expires=1783069200&x-signature=57l235s7qo6n8iO6ojAcTGHId9U%3D",
+      "author": "وليد الشهري .",
+      "original": true,
+      "duration": 36,
+      "album": ""
+    },
+    "play_count": 13847276,
+    "digg_count": 1977012,
+    "comment_count": 22302,
+    "share_count": 85719,
+    "download_count": 72208,
+    "collect_count": 123872,
+    "create_time": 1778953524,
+    "anchors": null,
+    "anchors_extras": "",
+    "is_ad": false,
+    "commerce_info": {
+      "adv_promotable": false,
+      "auction_ad_invited": false,
+      "branded_content_type": 0,
+      "is_diversion_ad": 0,
+      "organic_log_extra": "{\"req_id\":\"202607020930429A7FBA6263C30802AEC4\"}",
+      "with_comment_filter_words": false
+    },
+    "commercial_video_info": "",
+    "item_comment_settings": 0,
+    "mentioned_users": "",
+    "author": {
+      "id": "7346941523420480519",
+      "unique_id": "tlawo.22",
+      "nickname": "وليد الشهري .",
+      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d99b4ae2a899e390be285637120ca9a7~tplv-tiktokx-cropcenter-q:300:300:q70.jpeg?dr=8834&idc=useast5&ps=87d6e48a&refresh_token=b2d8f408&s=AWEME_DETAIL&sc=avatar&shcp=1d1a97fc&shp=d05b14bd&t=223449c4&x-expires=1783069200&x-signature=DGgRPH36XxTRO6yK1SLuEXkQkCo%3D"
+    },
+    "is_nff_or_nr": false
+  }
+}

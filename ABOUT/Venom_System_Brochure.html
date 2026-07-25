@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venom System v4.0 - العرض التقديمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        venom: {
+                            dark: '#050510',
+                            card: '#0e0e22',
+                            neon: '#39FF14',
+                            purple: '#9B59FF',
+                            blue: '#00E5FF',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #050510;
+            color: #ffffff;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        
+        .glass-card {
+            background: rgba(14, 14, 34, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(155, 89, 255, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to left, #00E5FF, #9B59FF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Print Settings */
+        @media print {
+            body {
+                background-color: #050510 !important;
+                color: #ffffff !important;
+            }
+            .page-break {
+                page-break-before: always;
+                break-before: page;
+            }
+            .no-print {
+                display: none !important;
+            }
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            .page-container {
+                width: 210mm;
+                height: 297mm;
+                padding: 15mm;
+                box-sizing: border-box;
+                overflow: hidden;
+                position: relative;
+            }
+            .glass-card {
+                background-color: #0e0e22 !important;
+                border: 1px solid #333 !important;
+            }
+        }
+
+        /* Screen Preview Settings */
+        @media screen {
+            .page-container {
+                width: 210mm;
+                min-height: 297mm;
+                margin: 20px auto;
+                background-color: #050510;
+                padding: 15mm;
+                box-shadow: 0 0 20px rgba(155, 89, 255, 0.3);
+                position: relative;
+                overflow: hidden;
+            }
+            .doc-wrapper {
+                background-color: #1a1a2e;
+                padding: 20px;
+            }
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="doc-wrapper">
+
+    <!-- Print Button (Screen Only) -->
+    <div class="fixed top-5 left-5 z-50 no-print">
+        <button onclick="window.print()" class="bg-gradient-to-r from-venom-purple to-venom-blue text-white px-6 py-3 rounded-full font-bold shadow-lg hover:shadow-xl transition-all flex items-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+            تحويل إلى PDF
+        </button>
+    </div>
+
+    <!-- PAGE 1: Cover -->
+    <div class="page-container flex flex-col justify-between">
+        <div class="absolute inset-0 z-0 opacity-20 bg-[url('presentation_images/hero_banner_1780790287489.png')] bg-cover bg-center"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+            
+            <!-- Header -->
+            <div class="text-center mt-10">
+                <div class="inline-block px-4 py-1 rounded-full border border-venom-purple text-venom-blue text-sm font-bold tracking-widest mb-4">V E N O M &nbsp;&nbsp;S Y S T E M</div>
+                <h1 class="text-6xl font-black mb-4 leading-tight">
+                    نظام الإدارة <span class="gradient-text">الأذكى</span><br>لصالات الجيم واللياقة
+                </h1>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    ارتقِ بأداء صالتك الرياضية مع أحدث نظام إدارة متكامل يجمع بين التقنية المتطورة، الذكاء الاصطناعي، والسهولة المطلقة.
+                </p>
+            </div>
+
+            <!-- Main Image -->
+            <div class="rounded-2xl overflow-hidden shadow-2xl border border-gray-800 my-8">
+                <img src="presentation_images/dashboard_mockup_1780790318027.png" alt="Dashboard" class="w-full h-auto">
+            </div>
+
+            <!-- Highlight Features -->
+            <div class="grid grid-cols-3 gap-4 mb-10 text-center">
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-venom-neon font-bold text-2xl mb-1">100%</div>
+                    <div class="text-sm text-gray-400">تحكم كامل</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-venom-blue font-bold text-2xl mb-1">واتساب</div>
+                    <div class="text-sm text-gray-400">تنبيهات تلقائية</div>
+                </div>
+                <div class="glass-card rounded-xl p-4">
+                    <div class="text-venom-purple font-bold text-2xl mb-1">باركود + صوت</div>
+                    <div class="text-sm text-gray-400">نظام دخول ذكي</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 2: Problem & Solution -->
+    <div class="page-container">
+        <h2 class="text-4xl font-bold mb-8 text-center"><span class="gradient-text">لماذا تحتاج Venom System؟</span></h2>
+        
+        <div class="grid grid-cols-2 gap-8 mb-8">
+            <div class="glass-card rounded-2xl p-8 border-l-4 border-l-venom-neon">
+                <h3 class="text-2xl font-bold mb-4 text-venom-neon">الحل الذكي والحديث</h3>
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex items-start gap-3">
+                        <span class="text-venom-neon mt-1">✓</span>
+                        <p>تسجيل حضور تلقائي وسريع بلمح البصر باستخدام الباركود.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-venom-neon mt-1">✓</span>
+                        <p>تنبيهات صوتية فورية تنطق حالة الاشتراك باللغة العربية.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-venom-neon mt-1">✓</span>
+                        <p>متابعة دقيقة للأرباح والديون مع إحصائيات مالية واضحة.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-venom-neon mt-1">✓</span>
+                        <p>إرسال رسائل تذكير بالواتساب تلقائياً للمشتركين لزيادة معدل التجديد.</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="glass-card rounded-2xl p-8 border-l-4 border-l-gray-600">
+                <h3 class="text-2xl font-bold mb-4 text-gray-400">المشاكل التقليدية</h3>
+                <ul class="space-y-4 text-gray-500">
+                    <li class="flex items-start gap-3">
+                        <span class="mt-1">✗</span>
+                        <p>الاعتماد على الدفاتر الورقية أو برامج معقدة وصعبة الاستخدام.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="mt-1">✗</span>
+                        <p>فقدان المشتركين بسبب نسيانهم موعد التجديد دون تذكير.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="mt-1">✗</span>
+                        <p>تلاعب الموظفين في الورديات وعدم القدرة على حصر الديون.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="mt-1">✗</span>
+                        <p>طوابير عند الاستقبال لتسجيل الحضور يدوياً.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800 mt-8">
+            <img src="presentation_images/owner_panel_1780790561370.png" alt="Owner Dashboard" class="w-full h-auto">
+        </div>
+        <p class="text-center text-gray-400 mt-4 text-sm">لوحة تحكم المالك السرية والمحمية لعرض الإحصائيات والأرباح</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 3: Smart Barcode & Voice -->
+    <div class="page-container">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-full bg-venom-purple flex items-center justify-center text-2xl font-bold">1</div>
+            <h2 class="text-3xl font-bold">نظام الدخول الذكي <span class="text-venom-purple">والتفاعل الصوتي</span></h2>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 mb-8">
+            <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                وداعاً للبحث اليدوي عن أسماء المشتركين! يولد النظام باركود فريد لكل مشترك، وبمجرد تمرير البطاقة، يقوم النظام بتسجيل الحضور في جزء من الثانية مع تفاعل صوتي فوري.
+            </p>
+            <div class="grid grid-cols-2 gap-6">
+                <div class="bg-venom-dark rounded-xl p-4 border border-gray-800">
+                    <h4 class="text-venom-neon font-bold mb-2">🟢 اشتراك ساري</h4>
+                    <p class="text-sm text-gray-400 italic">"أهلاً محمد، اشتراكك ساري. تبقى 5 أيام"</p>
+                </div>
+                <div class="bg-venom-dark rounded-xl p-4 border border-gray-800">
+                    <h4 class="text-red-500 font-bold mb-2">🔴 اشتراك منتهي</h4>
+                    <p class="text-sm text-gray-400 italic">"تنبيه! اشتراكك منتهي، يرجى التجديد"</p>
+                </div>
+                <div class="bg-venom-dark rounded-xl p-4 border border-gray-800">
+                    <h4 class="text-orange-500 font-bold mb-2">🟠 ديون متبقية</h4>
+                    <p class="text-sm text-gray-400 italic">"تنبيه! اشتراكك منتهي ولديك متأخرات"</p>
+                </div>
+                <div class="bg-venom-dark rounded-xl p-4 border border-gray-800">
+                    <h4 class="text-venom-blue font-bold mb-2">🔵 اشتراك مجمد</h4>
+                    <p class="text-sm text-gray-400 italic">"تنبيه! اشتراكك مجمد، راجع الإدارة"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800">
+            <img src="presentation_images/barcode_checkin_1780790551366.png" alt="Barcode Checkin" class="w-full h-auto">
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 4: WhatsApp Integration -->
+    <div class="page-container">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-full bg-venom-neon flex items-center justify-center text-venom-dark text-2xl font-bold">2</div>
+            <h2 class="text-3xl font-bold">التسويق الآلي <span class="text-venom-neon">وتنبيهات الواتساب</span></h2>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 mb-8 flex items-center gap-8">
+            <div class="w-2/3">
+                <h3 class="text-2xl font-bold mb-4">ارفع نسبة التجديد بنسبة 40%</h3>
+                <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                    العميل الذي ينسى موعد تجديده هو خسارة مباشرة لك! يمتلك Venom System نظاماً ذكياً متصلاً بتطبيق WhatsApp يقوم بإرسال رسائل آلية باحترافية وباسم الجيم الخاص بك.
+                </p>
+                <ul class="space-y-3 text-gray-400">
+                    <li class="flex items-center gap-2"><span>💬</span> تذكير قبل انتهاء الاشتراك بـ 7 أيام و 3 أيام.</li>
+                    <li class="flex items-center gap-2"><span>💬</span> رسالة فورية عند انتهاء الاشتراك لدعوته للتجديد.</li>
+                    <li class="flex items-center gap-2"><span>💬</span> رسائل مطالبة ودية لتسديد الديون المتأخرة.</li>
+                    <li class="flex items-center gap-2"><span>💬</span> إمكانية الإرسال الصامت في الخلفية عبر Meta API.</li>
+                </ul>
+            </div>
+            <div class="w-1/3">
+                <div class="bg-green-900/30 p-4 rounded-xl border border-green-500/50">
+                    <p class="text-sm text-green-400 mb-2 font-bold">مثال لرسالة:</p>
+                    <p class="text-sm text-gray-300">مرحباً (أحمد) 👋<br>نذكرك أن اشتراكك في (تيتان جيم) سينتهي خلال 3 أيام.<br>نتمنى تجديده قريباً 💪</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800">
+            <img src="presentation_images/whatsapp_feature_1780790340404.png" alt="WhatsApp Integration" class="w-full h-[400px] object-cover">
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 5: Dedicated Mobile App -->
+    <div class="page-container flex flex-col justify-between">
+        <div>
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-12 h-12 rounded-full bg-pink-600 flex items-center justify-center text-white text-2xl font-bold">3</div>
+                <h2 class="text-3xl font-bold">تطبيق الموبايل الذكي <span class="text-pink-400">والمراقبة عن بعد</span></h2>
+            </div>
+
+            <!-- Hook text -->
+            <p class="text-base text-gray-300 leading-relaxed mb-6">
+                هل مللت من البقاء في الجيم طوال اليوم؟ مع <b>Venom System</b>، يمكنك مراقبة وصالتك الرياضية بالكامل مباشرة من هاتفك الشخصي (أندرويد أو آيفون) من أي مكان في العالم مجاناً بالكامل وبأقصى درجات الأمان!
+            </p>
+
+            <!-- Grid of benefits -->
+            <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="glass-card rounded-xl p-4 border border-pink-500/30">
+                    <h4 class="text-pink-400 font-bold mb-1 flex items-center gap-2">📱 بدون اشتراك دومين (Domain)</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        لا داعي لدفع رسوم سنوية لشركات الاستضافة أو حجز اسم نطاق خاص (Domain). يتم ربط هاتفك بالبرنامج الرئيسي مباشرة ومجاناً.
+                    </p>
+                </div>
+                
+                <div class="glass-card rounded-xl p-4 border border-pink-500/30">
+                    <h4 class="text-venom-neon font-bold mb-1 flex items-center gap-2">💰 صفر رسوم سيرفر شهرية</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        نحن نؤمن بالدفع لمرة واحدة. اشترِ النظام وقم بتفعيل تطبيق الهاتف دون أي اشتراكات دورية أو تكاليف خفية مدى الحياة.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-pink-500/30">
+                    <h4 class="text-venom-blue font-bold mb-1 flex items-center gap-2">🔒 اتصال نفق آمن ومشفر</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        تنتقل البيانات عبر نفق اتصال مشفر وآمن (Secure Tunneling) مباشرة من جهاز الجيم إلى هاتفك الشخصي دون وساطة لحماية خصوصيتك.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-pink-500/30">
+                    <h4 class="text-venom-purple font-bold mb-1 flex items-center gap-2">⚡ مراقبة لحظية ثانية بثانية</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        تابع حضور اللاعبين، والاشتراكات الجديدة، وحالة الموظفين والورديات، والمبيعات اللحظية، مع إحصائيات مالية شاملة في يدك.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800">
+            <img src="presentation_images/mobile_app_mockup_1780790329672.png" alt="Mobile App Mockup" class="w-full h-[320px] object-cover object-top">
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 6: Multi-Modules & Security -->
+    <div class="page-container flex flex-col justify-between">
+        <div>
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-12 h-12 rounded-full bg-venom-blue flex items-center justify-center text-venom-dark text-2xl font-bold">4</div>
+                <h2 class="text-3xl font-bold">إدارة متكاملة <span class="text-venom-blue">لكل ركن وصالة</span></h2>
+            </div>
+
+            <p class="text-base text-gray-300 leading-relaxed mb-6">
+                يتجاوز Venom System مجرد تسجيل الحضور، فهو نظام شامل يغطي جميع الاحتياجات التجارية والتشغيلية لصالتك الرياضية والمرافق الملحقة بها.
+            </p>
+
+            <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="glass-card rounded-xl p-4 border border-venom-blue/20">
+                    <h4 class="text-venom-blue font-bold mb-1 flex items-center gap-2">🛒 نقطة بيع ومخازن (POS)</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        بيع المكملات والمياه والملابس بباركود خاص وجرد للمخزون مع تنبيهات ذكية عند اقتراب نفاذ المنتجات لمنع توقف الأرباح.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-cyan-500/20">
+                    <h4 class="text-cyan-400 font-bold mb-1 flex items-center gap-2">🏥 العلاج الطبيعي والتأهيل</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        قسم خاص لإدارة حجوزات وجلسات العلاج الطبيعي، الحجامة، والإبر الصينية، وتتبع تقدم حالة كل مريض وملفه بشكل مستقل.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-orange-500/20">
+                    <h4 class="text-orange-400 font-bold mb-1 flex items-center gap-2">🧖 الساونا والمرافق</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        تخصيص عدد جلسات محددة داخل الاشتراكات لمرافق الجيم الاسترخائية وخصمها آلياً لضمان عدم حدوث تجاوزات أو خسائر.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-green-500/20">
+                    <h4 class="text-green-400 font-bold mb-1 flex items-center gap-2">🛡️ نظام الورديات وسجل الأمان</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        ورديات منفصلة برمز سري لكل موظف لضبط إغلاق الصندوق. مع سجل رقابة (Audit Log) سري يسجل عمليات الحذف والتعديل منعاً للسرقة.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800">
+            <img src="presentation_images/security_backup_1780790370357.png" alt="Security & Backup" class="w-full h-[320px] object-cover">
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- PAGE 7: Analytics & Reports -->
+    <div class="page-container flex flex-col justify-between">
+        <div>
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-12 h-12 rounded-full bg-venom-purple flex items-center justify-center text-white text-2xl font-bold">5</div>
+                <h2 class="text-3xl font-bold">التحليل المالي الذكي <span class="gradient-text">والتقارير الفورية</span></h2>
+            </div>
+
+            <p class="text-base text-gray-300 leading-relaxed mb-6">
+                القرارات الناجحة مبنية على أرقام دقيقة. يقدم لك البرنامج لوحة تحكم متقدمة تحلل أداء الجيم المالي وتساعدك على اتخاذ القرارات لزيادة أرباحك وتخفيض التكاليف.
+            </p>
+
+            <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="glass-card rounded-xl p-4 border border-venom-purple/20">
+                    <h4 class="text-venom-purple font-bold mb-1">📊 حساب صافي الربح الفعلي</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        تسجيل فوري لجميع الإيرادات (الاشتراكات، المبيعات، الجلسات) وخصم المصروفات الثابتة والمتغيرة لحساب صافي الربح الحقيقي.
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-xl p-4 border border-venom-blue/20">
+                    <h4 class="text-venom-blue font-bold mb-1">📥 تصدير التقارير بضغطة زر</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        احصل على تقارير مالية احترافية، تقارير الحضور، المديونيات، وسجل المبيعات، وصدرها مباشرة بصيغتي PDF و Excel للتحليل الخارجي.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-800 mb-6">
+            <img src="presentation_images/reports_analytics_1780790362030.png" alt="Reports & Analytics" class="w-full h-[260px] object-cover object-top">
+        </div>
+
+        <!-- Footer Contact -->
+        <div class="text-center p-4 bg-venom-dark border border-gray-800 rounded-2xl">
+            <h3 class="text-xl font-bold mb-1 text-white">استثمر في راحة بالك ونمو صالتك الرياضية</h3>
+            <p class="text-xs text-gray-400 mb-2">يدعم النظام الترخيص والربط بجهاز الكمبيوتر عبر كود العتاد الفريد (Hardware ID) لضمان حماية ترخيصك.</p>
+            <div class="inline-block px-4 py-2 bg-gradient-to-r from-venom-purple to-venom-blue text-white font-bold rounded-full text-xs shadow-md">
+                Venom System v4.0 - صُنع لإدارة المستقبل بذكاء وأمان
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

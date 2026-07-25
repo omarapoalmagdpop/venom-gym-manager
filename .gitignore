@@ -1,0 +1,86 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.spec
+
+# Database files (crucial to ignore personal/client data)
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+
+# Large archives and release builds (over GitHub size limit)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.apk
+*.exe
+*.dll
+*.old
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosenv/
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local/Agent folders
+.agents/
+logs/
+backups/
+photos/
+barcodes/
+scratch/
+scrape/
+wep/
+wa_bridge/
+mobile_app/
+auto_motion_graphics/
